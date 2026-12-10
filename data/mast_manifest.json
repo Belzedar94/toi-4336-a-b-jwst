@@ -1,0 +1,182 @@
+{
+  "target": "TOI-4336 A b",
+  "snapshot": {
+    "utc": "2026-12-10T16:43:23.694111+00:00",
+    "tap": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+    "adql": "select pl_name,hostname,ra,dec,tran_flag,pl_rade,pl_eqt,pl_insol,\npl_orbper,pl_orbpererr1,pl_orbpererr2,pl_tranmid,pl_tranmiderr1,pl_tranmiderr2,\npl_tranmid_systemref,pl_trandur,pl_ratror,pl_ratdor,pl_imppar,pl_orbincl,\npl_orbeccen,pl_orblper,pl_bmasse,pl_bmassprov,st_teff,st_logg,st_met,st_rad,st_mass,\npl_orbper_reflink,pl_tranmid_reflink from pscomppars\nwhere tran_flag=1 and pl_rade<=3.8 and (pl_eqt<=680 or pl_insol<=30) order by pl_name",
+    "mast": "https://mast.stsci.edu/api/v0/invoke",
+    "mast_service": "Mast.Caom.Filtered",
+    "filters": {
+      "obs_collection": "JWST",
+      "dataRights": "PUBLIC",
+      "dataproduct_type": "timeseries",
+      "calib_level": 3
+    },
+    "trexolists": "https://www.stsci.edu/~nnikolov/TrExoLiSTS/JWST/03_trexolists_extended.csv",
+    "http_status": 200
+  },
+  "associations": [
+    {
+      "target": "TOI-4336 A b",
+      "association": "jw04711-o001_t001_niriss_clear-gr700xd-substrip96",
+      "release": "2026-06-29",
+      "scheduled": true,
+      "public": "PUBLIC",
+      "epoch": 93,
+      "predicted_bjd": 2460854.8533929996,
+      "products": [
+        {
+          "productfilename": "jw04711-o001_t001_niriss_clear-gr700xd-substrip96_whtlt.ecsv",
+          "datauri": "mast:JWST/product/jw04711-o001_t001_niriss_clear-gr700xd-substrip96_whtlt.ecsv",
+          "contentlength": "77400",
+          "contentchecksum": "md5:56c5512289d0957434a8ed84c0820f59",
+          "cache_file": "jw04711-o001_t001_niriss_clear-gr700xd-substrip96_whtlt.ecsv.gz",
+          "cache_sha256": "f59460ce1e68df77f24fb1f3f27090df365278434ec7b245980134048e7bb834",
+          "fits_or_ecsv_sha256": "2cade2dc18442a31df4c601142a08963faa18d32d32645d4e85a3fc3bcbb3aff",
+          "bytes": 77400,
+          "cached_bytes": 33718,
+          "http_status": 200
+        },
+        {
+          "productfilename": "jw04711-o001_t001_niriss_clear-gr700xd-substrip96_x1dints.fits",
+          "datauri": "mast:JWST/product/jw04711-o001_t001_niriss_clear-gr700xd-substrip96_x1dints.fits",
+          "contentlength": "558316800",
+          "contentchecksum": "md5:03860d44128788c1a178a69849810b12",
+          "cache_file": "jw04711-o001_t001_niriss_clear-gr700xd-substrip96_x1dints.fits.gz",
+          "cache_sha256": "14081a57741a11c45442649a4aa8f18e78bd9bf817d9eed041cd93fe1abf86de",
+          "fits_or_ecsv_sha256": "8a683f4a4989270f7362a2afd00a3230119136366419b9fab6b22ddcc2ff785f",
+          "bytes": 558316800,
+          "cached_bytes": 97285347,
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "target": "TOI-4336 A b",
+      "association": "jw04711-o002_t001_nirspec_f290lp-g395h-s1600a1-sub2048",
+      "release": "2026-07-31",
+      "scheduled": true,
+      "public": "PUBLIC",
+      "epoch": 95,
+      "predicted_bjd": 2460887.5260949996,
+      "products": [
+        {
+          "productfilename": "jw04711-o002_t001_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+          "datauri": "mast:JWST/product/jw04711-o002_t001_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+          "contentlength": "188917",
+          "contentchecksum": "md5:3ffe730112bdb17088e291e739fce455",
+          "cache_file": "jw04711-o002_t001_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv.gz",
+          "cache_sha256": "6e24b102475e010ddce68f0d1114bebedac60d8b6ec07f121fabe37a103f7b57",
+          "fits_or_ecsv_sha256": "58a2ac4f09af489be62bbeae95bf3bc0e6a1e165cea33ebf1dcbce86a50d3c01",
+          "bytes": 188917,
+          "cached_bytes": 77424,
+          "http_status": 200
+        },
+        {
+          "productfilename": "jw04711-o002_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits",
+          "datauri": "mast:JWST/product/jw04711-o002_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits",
+          "contentlength": "791372160",
+          "contentchecksum": "md5:af584b4b154f5a40f575e5976f578469",
+          "cache_file": "jw04711-o002_t001_nirspec_f290lp-g395h-s1600a1-sub2048_x1dints.fits.gz",
+          "cache_sha256": "82062bc5518ea1ba136922c87bf4c3c5f6ea7bfb2c24ced51297a8e2079c6a85",
+          "fits_or_ecsv_sha256": "a3d70ca699275cee614d9bd811f2296715821606c353e8d2f70a724c1fbe94e2",
+          "bytes": 791372160,
+          "cached_bytes": 257765269,
+          "http_status": 200
+        }
+      ]
+    }
+  ],
+  "mission_reproducibility": {
+    "seed": 70734711,
+    "training_draws": 2048,
+    "held_out_draws": 65536,
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.0",
+      "astropy": "8.0.3",
+      "matplotlib": "3.10.8",
+      "batman-package": "2.5.3",
+      "threadpoolctl": "3.8.0",
+      "requests": "2.33.1",
+      "pypdf": "6.9.2"
+    }
+  },
+  "source_sha256": {
+    "JWST_EXOPLANET_BIOSIGNATURE_REPORT.md": "b2278eaedb4eaab359746e9cc7f9345af4d5658b6bea97664d89468625fa5cf2",
+    "summary.json": "c14d37ab938417855d5d977b109f7facad58531c3e37124203e79fcb31772b9b",
+    "archive_shortlist.csv": "e1086a91dd5bd7ba208fb462b8aecbd2524741b8eea19bc9f495a8bf49b18c2c",
+    "transmission_spectra.csv": "8cfca0d31d6031cfddb76ba5cf39ec586771a11f2910cec5fae4bdcc95bb3d7f",
+    "white_light.csv": "f84700261d19f89b234296ea85e5e2f77930fba48c56dda575b60816c840b214",
+    "spectral_covariance.npz": "8f4c096e7ff6ed432d57d0783bb0178a38507462b76424e8d0470a6f5012dcd9",
+    "JWST_EXOPLANET_DIAGNOSTICS.png": "75280222a2da4cc539b3c5b094d887a47adf8fc617031ec499aa1d88f2f18d01"
+  },
+  "astrometry": {
+    "host": "TOI-4336 A",
+    "tic_id": "TIC 166184428",
+    "source_id": "6113245033656232448",
+    "catalogue": "Gaia DR4",
+    "frame": "ICRS",
+    "position_epoch": "J2000.0",
+    "ra_j2000_deg": 206.1061555322265,
+    "dec_j2000_deg": -40.33764476944829,
+    "gaia_catalogue_row": {
+      "ref_epoch": 2017.5,
+      "ra": 206.1071235504374,
+      "dec": -40.33731259365547,
+      "parallax": 44.40330399111049,
+      "pmra": 151.78733727210974,
+      "pmdec": 68.33319180287793,
+      "radial_velocity": 17.385654,
+      "phot_g_mean_mag": 12.269426
+    },
+    "nasa_composite_position_deg": {
+      "ra": 206.1070129,
+      "dec": -40.3373505
+    },
+    "nasa_cross_id": "Gaia DR3 6113245033656232448",
+    "gaia_adql": "SELECT source_id, ref_epoch, ra, dec, parallax, pmra, pmdec, radial_velocity, phot_g_mean_mag, COORD1(EPOCH_PROP_POS(ra,dec,parallax,pmra,pmdec,radial_velocity,ref_epoch,2000.0)) AS ra_j2000, COORD2(EPOCH_PROP_POS(ra,dec,parallax,pmra,pmdec,radial_velocity,ref_epoch,2000.0)) AS dec_j2000 FROM gaiadr4.gaia_source WHERE source_id = 6113245033656232448",
+    "gaia_tap_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+source_id%2C+ref_epoch%2C+ra%2C+dec%2C+parallax%2C+pmra%2C+pmdec%2C+radial_velocity%2C+phot_g_mean_mag%2C+COORD1%28EPOCH_PROP_POS%28ra%2Cdec%2Cparallax%2Cpmra%2Cpmdec%2Cradial_velocity%2Cref_epoch%2C2000.0%29%29+AS+ra_j2000%2C+COORD2%28EPOCH_PROP_POS%28ra%2Cdec%2Cparallax%2Cpmra%2Cpmdec%2Cradial_velocity%2Cref_epoch%2C2000.0%29%29+AS+dec_j2000+FROM+gaiadr4.gaia_source+WHERE+source_id+%3D+6113245033656232448",
+    "nasa_tap_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2Cgaia_dr3_id%2Ctic_id%2Cra%2Cdec+FROM+pscomppars+WHERE+pl_name%3D%27TOI-4336+A+b%27&format=csv",
+    "method": "Matched the NASA archive host identifier to the DR4 source and position. ESA EPOCH_PROP_POS propagates the DR4 six-dimensional motion from its reference epoch to J2000.0. The independent STScI fixed-target J2000 coordinates agree within 0.02 arcsec."
+  },
+  "literature_scope": {
+    "checked_utc": "2026-12-10T16:56:43.276358+00:00",
+    "search": "(all:\"TOI-4336\" OR all:\"TOI 4336\") AND submittedDate:[200001010000 TO 202612102359]",
+    "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22TOI-4336%22+OR+all%3A%22TOI+4336%22%29+AND+submittedDate%3A%5B200001010000+TO+202612102359%5D&sortBy=submittedDate&sortOrder=descending&max_results=150",
+    "returned_records": 3,
+    "search_fields": "arXiv all-fields query, with titles and abstracts inspected",
+    "scope": "Public JWST transmission analysis of this planet",
+    "records": [
+      {
+        "id": "http://arxiv.org/abs/2601.22115v2",
+        "title": "Densities of small planets around the M dwarfs TOI-4336 A and TOI-4342 with ESPRESSO: Three sub-Neptunes, one super-Earth, and a Neptune-mass candidate",
+        "published": "2026-01-29T18:44:17Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2601.21774v1",
+        "title": "Hidden Gems in TESS: sherlock finds two new rocky planets around nearby M dwarfs",
+        "published": "2026-01-29T14:24:18Z"
+      },
+      {
+        "id": "http://arxiv.org/abs/2404.12722v1",
+        "title": "TOI-4336 A b: A temperate sub-Neptune ripe for atmospheric characterization in a nearby triple M-dwarf system",
+        "published": "2024-04-19T09:04:12Z"
+      }
+    ],
+    "selected_references": [
+      [
+        "GO 4711, the two TOI-4336 transits",
+        "https://www.stsci.edu/jwst-program-info/download/jwst/pdf/4711/"
+      ],
+      [
+        "TOI-4336 HST presentation ahead of JWST",
+        "https://exoclimes.org/Exoclimes%20VII%20Abstract%20Booklet_Final.pdf"
+      ],
+      [
+        "TOI-4336 BJD-TDB ephemeris",
+        "https://academic.oup.com/mnras/article/549/1/stag710/8654597"
+      ]
+    ]
+  }
+}

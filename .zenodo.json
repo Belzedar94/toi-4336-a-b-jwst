@@ -1,0 +1,28 @@
+{
+  "title": "A single-visit 3.3 µm transmission feature in TOI-4336 A b",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-10",
+  "version": "1.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Jimenez Alba, David",
+      "affiliation": "Independent Researcher, Spain"
+    }
+  ],
+  "description": "<p>A same-detector contrast and tests of competing absorbers in a temperate sub-Neptune, using JWST GO 4711.</p><p>Includes compact derived measurements, offline verification code, a manuscript and referee diagnostics.</p>",
+  "keywords": [
+    "TOI-4336 A b",
+    "JWST",
+    "transmission spectroscopy",
+    "correlated noise"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Belzedar94/toi-4336-a-b-jwst/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

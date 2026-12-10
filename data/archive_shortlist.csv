@@ -1,0 +1,3 @@
+planet,association,release,program,mode,radius_earth,eqt_K,strict_cut,scheduled_letter_match,linear_ephemeris_overlap
+TOI-4336 A b,jw04711-o002_t001_nirspec_f290lp-g395h-s1600a1-sub2048,2026-07-31,4711,F290LP;G395H,2.137,309.4,True,True,True
+TOI-4336 A b,jw04711-o001_t001_niriss_clear-gr700xd-substrip96,2026-06-29,4711,CLEAR;GR700XD,2.137,309.4,True,True,True
