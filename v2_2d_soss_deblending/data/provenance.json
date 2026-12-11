@@ -1,0 +1,430 @@
+{
+  "segments": [
+    {
+      "product": {
+        "productfilename": "jw04711001001_04102_00001-seg001_nis_calints.fits",
+        "datauri": "mast:JWST/product/jw04711001001_04102_00001-seg001_nis_calints.fits",
+        "contentlength": "1749384000",
+        "contentchecksum": "md5:af4d447825248c52417ab793db6e79de"
+      },
+      "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw04711/jw04711001001/jw04711001001_04102_00001-seg001_nis_calints.fits",
+      "sha256": "69cb0b9da5952a2ab518aa486f9ff1e8b79ab75763b6dbd4e95ec0076614dcbe",
+      "bytes": 1749384000,
+      "utc": "2026-12-10T22:08:02.331209+00:00",
+      "hdu": [
+        "PRIMARY",
+        "SCI",
+        "ERR",
+        "DQ",
+        "INT_TIMES",
+        "VAR_POISSON",
+        "VAR_RNOISE",
+        "VAR_FLAT",
+        "ASDF"
+      ],
+      "shape": [
+        360,
+        96,
+        2048
+      ],
+      "header": {
+        "CAL_VER": "3.0.0",
+        "CRDS_CTX": "jwst_1584.pmap",
+        "PA_V3": 96.78243531787494,
+        "ROLL_REF": 96.93338248719789,
+        "V3I_YANG": 0.56126717,
+        "VPARITY": -1,
+        "FASTAXIS": -2,
+        "SLOWAXIS": -1,
+        "V2_REF": -351.786079,
+        "V3_REF": -686.173172,
+        "RA_REF": 206.1075494229082,
+        "DEC_REF": -40.337153753662236,
+        "TARG_RA": 206.10756564068012,
+        "TARG_DEC": -40.33716011429052,
+        "SUBSTRT1": 1,
+        "SUBSTRT2": 1803,
+        "SUBSIZE1": 2048,
+        "SUBSIZE2": 96,
+        "INTSTART": 1,
+        "INTEND": 360,
+        "SUBARRAY": "SUBSTRIP96",
+        "S_WCS": "COMPLETE",
+        "R_SPECTR": null,
+        "R_WAVEMA": null,
+        "R_PASTHR": null,
+        "BUNIT": "DN/s"
+      }
+    },
+    {
+      "product": {
+        "productfilename": "jw04711001001_04102_00001-seg002_nis_calints.fits",
+        "datauri": "mast:JWST/product/jw04711001001_04102_00001-seg002_nis_calints.fits",
+        "contentlength": "1655012160",
+        "contentchecksum": "md5:218b258611398ce13a32e16759176cfc"
+      },
+      "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw04711/jw04711001001/jw04711001001_04102_00001-seg002_nis_calints.fits",
+      "sha256": "ea1efc9c5756fdf2fe794e5b1b6d28fc96685751b8cc6dd43c3e6858f331fa2e",
+      "bytes": 1655012160,
+      "utc": "2026-12-10T22:08:48.401385+00:00",
+      "hdu": [
+        "PRIMARY",
+        "SCI",
+        "ERR",
+        "DQ",
+        "INT_TIMES",
+        "VAR_POISSON",
+        "VAR_RNOISE",
+        "VAR_FLAT",
+        "ASDF"
+      ],
+      "shape": [
+        340,
+        96,
+        2048
+      ],
+      "header": {
+        "CAL_VER": "3.0.0",
+        "CRDS_CTX": "jwst_1584.pmap",
+        "PA_V3": 96.78243531787494,
+        "ROLL_REF": 96.93338248719789,
+        "V3I_YANG": 0.56126717,
+        "VPARITY": -1,
+        "FASTAXIS": -2,
+        "SLOWAXIS": -1,
+        "V2_REF": -351.786079,
+        "V3_REF": -686.173172,
+        "RA_REF": 206.1075494229082,
+        "DEC_REF": -40.337153753662236,
+        "TARG_RA": 206.10756564068012,
+        "TARG_DEC": -40.33716011429052,
+        "SUBSTRT1": 1,
+        "SUBSTRT2": 1803,
+        "SUBSIZE1": 2048,
+        "SUBSIZE2": 96,
+        "INTSTART": 361,
+        "INTEND": 700,
+        "SUBARRAY": "SUBSTRIP96",
+        "PA_APER": 97.49464965719788,
+        "PWCPOS": 245.705338,
+        "R_PSTSOS": "crds://jwst_niriss_pastasoss_0003.asdf",
+        "R_SPCWCS": "crds://jwst_niriss_specwcs_0002.asdf",
+        "BUNIT": "DN/s"
+      }
+    },
+    {
+      "product": {
+        "productfilename": "jw04711001001_04102_00001-seg003_nis_calints.fits",
+        "datauri": "mast:JWST/product/jw04711001001_04102_00001-seg003_nis_calints.fits",
+        "contentlength": "1655012160",
+        "contentchecksum": "md5:9301e01a09557a0a2639b45db8004ff4"
+      },
+      "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw04711/jw04711001001/jw04711001001_04102_00001-seg003_nis_calints.fits",
+      "sha256": "481a05ac04c1f60e63cbcdc5ddb2475415336a203551438dc7f17b5b8dd7c926",
+      "bytes": 1655012160,
+      "utc": "2026-12-10T22:10:51.813336+00:00",
+      "hdu": [
+        "PRIMARY",
+        "SCI",
+        "ERR",
+        "DQ",
+        "INT_TIMES",
+        "VAR_POISSON",
+        "VAR_RNOISE",
+        "VAR_FLAT",
+        "ASDF"
+      ],
+      "shape": [
+        340,
+        96,
+        2048
+      ],
+      "header": {
+        "CAL_VER": "3.0.0",
+        "CRDS_CTX": "jwst_1584.pmap",
+        "PA_V3": 96.78243531787494,
+        "ROLL_REF": 96.93338248719789,
+        "V3I_YANG": 0.56126717,
+        "VPARITY": -1,
+        "FASTAXIS": -2,
+        "SLOWAXIS": -1,
+        "V2_REF": -351.786079,
+        "V3_REF": -686.173172,
+        "RA_REF": 206.1075494229082,
+        "DEC_REF": -40.337153753662236,
+        "TARG_RA": 206.10756564068012,
+        "TARG_DEC": -40.33716011429052,
+        "SUBSTRT1": 1,
+        "SUBSTRT2": 1803,
+        "SUBSIZE1": 2048,
+        "SUBSIZE2": 96,
+        "INTSTART": 701,
+        "INTEND": 1040,
+        "SUBARRAY": "SUBSTRIP96",
+        "PA_APER": 97.49464965719788,
+        "PWCPOS": 245.705338,
+        "R_PSTSOS": "crds://jwst_niriss_pastasoss_0003.asdf",
+        "R_SPCWCS": "crds://jwst_niriss_specwcs_0002.asdf",
+        "BUNIT": "DN/s"
+      }
+    }
+  ],
+  "wavelength": {
+    "path": "data_cache\\jwst_exoplanets\\jw04711-o001_t001_niriss_clear-gr700xd-substrip96_x1dints.fits.gz",
+    "sha256_gzip": "14081a57741a11c45442649a4aa8f18e78bd9bf817d9eed041cd93fe1abf86de",
+    "hdu": "EXTRACT1D",
+    "columns": [
+      "INT_NUM",
+      "WAVELENGTH",
+      "FLUX",
+      "FLUX_ERROR",
+      "FLUX_VAR_POISSON",
+      "FLUX_VAR_RNOISE",
+      "FLUX_VAR_FLAT",
+      "SURF_BRIGHT",
+      "SB_ERROR",
+      "SB_VAR_POISSON",
+      "SB_VAR_RNOISE",
+      "SB_VAR_FLAT",
+      "DQ",
+      "BACKGROUND",
+      "BKGD_ERROR",
+      "BKGD_VAR_POISSON",
+      "BKGD_VAR_RNOISE",
+      "BKGD_VAR_FLAT",
+      "NPIXELS",
+      "N_ALONGDISP",
+      "SEGMENT",
+      "MJD-BEG",
+      "MJD-AVG",
+      "MJD-END",
+      "TDB-BEG",
+      "TDB-MID",
+      "TDB-END"
+    ],
+    "spectral_order": 1,
+    "shape": [
+      360,
+      2048
+    ]
+  },
+  "order_reference": {
+    "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06543/jw06543001001/jw06543001001_04101_00001-seg001_nis_calints.fits",
+    "etag": "\"fa07d9d9817c02a00a6063c726b51282-47\"",
+    "range": "bytes 28800-10514559/2441407680",
+    "range_sha256": "dd4534fd8259e0afda70b77f93e01808060a7f39b6dc9153be13b42f0e1c3c72",
+    "processed_sha256": "9612179812aaed8f0d262b7cfb72a448034bae7ab734eb41a69080339d2cc027",
+    "pwcpos": 245.78600000000003,
+    "substart2": 1793,
+    "n": 5,
+    "utc": "2026-12-10T22:06:16.486665+00:00"
+  },
+  "original_detector": {
+    "product": "detector.h5",
+    "sha256": "c1696289beb33af5b1ecc116cd90c8905ce225bcba0dab54c17b8f57ad2c8fa3",
+    "utc": "2026-12-10T22:10:52.956456+00:00"
+  },
+  "pixel_verification": {
+    "utc": "2026-12-10T23:15:07.534052+00:00",
+    "network": "disabled",
+    "result": {
+      "integrations": 1040,
+      "alternatives": 63,
+      "joint_channels": 41
+    }
+  },
+  "registration": {
+    "original_local_record": [
+      "2026-12-10T21:53:33.0618657Z",
+      "157d88762d65a8c5d703a158a19ff61a846e62fe18d162ee4dbae67318ef1ff9  results/bio_v3_jwst_deep/PREREGISTRATION.md"
+    ],
+    "excerpt": "Verbatim TOI-4336 A b section only",
+    "excerpt_sha256": "8692dc6a2da69aaed80af6a6fc026c9d613592d49d6e7e0b88c4661a38287f29"
+  },
+  "model_grid_sources": {
+    "temperature_K": 300,
+    "pressure_Pa": 100,
+    "molecular": {
+      "CH4": {
+        "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/e499ecfd97873955e565a53c39ea74917285fddc/Opac/opacCH4.dat",
+        "sha256": "e90f7597bce13fc655d427805748e00eae9b0c3ebc9b0a40a502d24d0c391ce1",
+        "pressure_Pa": 100,
+        "temperature_K": [
+          300,
+          400
+        ],
+        "units": "m2/molecule"
+      },
+      "H2O": {
+        "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/e499ecfd97873955e565a53c39ea74917285fddc/Opac/opacH2O.dat",
+        "sha256": "7ccf6352c58af507b8c2505832b85aff8e164d80b24464240290670b6bebd6cf",
+        "pressure_Pa": 100,
+        "temperature_K": [
+          300,
+          400
+        ],
+        "units": "m2/molecule"
+      },
+      "CO2": {
+        "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/e499ecfd97873955e565a53c39ea74917285fddc/Opac/opacCO2.dat",
+        "sha256": "2574062e195b8a155e71310a1a8b6ba1e971e69a94637b4694b175d187060e11",
+        "pressure_Pa": 100,
+        "temperature_K": [
+          300,
+          400
+        ],
+        "units": "m2/molecule"
+      },
+      "CO": {
+        "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/e499ecfd97873955e565a53c39ea74917285fddc/Opac/opacCO.dat",
+        "sha256": "e6d7d7e158c971317584b3c126154bfb58990243486df100ceb241a1ed86e512",
+        "pressure_Pa": 100,
+        "temperature_K": [
+          300,
+          400
+        ],
+        "units": "m2/molecule"
+      },
+      "C2H6": {
+        "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/e499ecfd97873955e565a53c39ea74917285fddc/Opac/opacC2H6.dat",
+        "sha256": "47ccc53077815ac1b415a3a4e7744ce4e8d3393355a2232f831dcc7ab2fd0e10",
+        "pressure_Pa": 100,
+        "temperature_K": [
+          300,
+          400
+        ],
+        "units": "m2/molecule"
+      },
+      "NH3": {
+        "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/e499ecfd97873955e565a53c39ea74917285fddc/Opac/opacNH3.dat",
+        "sha256": "6b2b6c38e846121755e0571fc5b2d4307aba3eb0621866fe8483aea37380faed",
+        "pressure_Pa": 100,
+        "temperature_K": [
+          300,
+          400
+        ],
+        "units": "m2/molecule"
+      },
+      "H2S": {
+        "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/e499ecfd97873955e565a53c39ea74917285fddc/Opac/opacH2S.dat",
+        "sha256": "4528aa9fb1861467a603398fe5d57e76ac2aeab2e83e88fc9b8ea1dfb8023c6c",
+        "pressure_Pa": 100,
+        "temperature_K": [
+          300,
+          400
+        ],
+        "units": "m2/molecule"
+      },
+      "SO2": {
+        "url": "https://raw.githubusercontent.com/elizakempton/Exo_Transmit/e499ecfd97873955e565a53c39ea74917285fddc/Opac/opacSO2.dat",
+        "sha256": "69260400650fa0810379acbd7c20e5ea03a6302bcf5b4394399a51179101053a",
+        "pressure_Pa": 100,
+        "temperature_K": [
+          300,
+          400
+        ],
+        "units": "m2/molecule"
+      }
+    },
+    "relative_shapes": {
+      "DMS": {
+        "study": "Tsai et al. (2026), arXiv:2603.19803v1, Fig. 12, FELIX curve",
+        "url": "https://arxiv.org/src/2603.19803v1",
+        "article": "https://arxiv.org/html/2603.19803v1#S4.F12",
+        "lab_paper": "https://doi.org/10.1021/acs.jpca.6c03211",
+        "source_member": "figs/DMS-felix-pnnl.pdf",
+        "panel_sha256": "e46176616b7fc0e7b050131b35ef197e7f73a36869225a43dac8592267ef5268",
+        "state": "300 K gas, molecular beam, semi-experimental cross section",
+        "units": "cm2 per molecule",
+        "wavelength_window_um": [
+          3.03,
+          3.7
+        ],
+        "method": "Calibrated vector-path digitization, relative amplitude screen",
+        "license": "CC BY 4.0, Tsai et al."
+      },
+      "CH3Cl": {
+        "url": "https://webbook.nist.gov/cgi/cbook.cgi?JCAMP=C74873&Index=0&Type=IR",
+        "sha256": "7ba21d506f4e107b303c1ec18d4358fa69773a89e55c191841913542f66c5c68",
+        "title": "METHYL CHLORIDE",
+        "state": "GAS (200 mmHg DILUTED TO A TOTAL PRESSURE OF 600 mmHg WITH NITROGEN)",
+        "source": "DOW CHEMICAL COMPANY",
+        "yunits": "TRANSMITTANCE"
+      }
+    },
+    "stellar": {
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_2000.fits": "15a1101e52bd39989ca5e69fb0d0d3da0604cca545779289077fa6dd153aa44e",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_2300.fits": "4d93fa7b3830b8c3f64f1696d66ced97f9bab9a519decf285ee9bfb9a2bda81b",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_2500.fits": "b01aa88bc8f72016e72ff7943e05f64dceea84ab14a47b19c8e8ca89ed25ce05",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_2800.fits": "a0e9082bd0de33b1c1f5f2ad94874abb8b49dd6f0abb2a6e33c67bce96e048b6",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_3100.fits": "0bafb5795ca907bbc18116f6035b190f9253c3c32812d96e6608a3b040bbeb4e",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_3300.fits": "c247fe8035efb8b1c254d8e2966f94d50d0e295ba6301076af9b4bbd7122b9d0",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_3500.fits": "eb3355d78a00263c567b273727ed90e2a198e4f022bb7f733763177fae862600",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_3800.fits": "4cb17984ef462dfecaad793d0771a42752cde1198cb26355042b9c27922057a6",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_4100.fits": "3cc50e608f7d889f32e73e8936d5a04559cb430ffdcc4dbfc88112a3243707d1",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_4500.fits": "729fda742382b1d0ff58da63c55daab7f02423e41f8718df7973fb951fc05b9c",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_5000.fits": "271d278b0d7eb10fb5733298ede4f27ddc0a2c52f311167d67319b11d3f1185d",
+      "https://ssb.stsci.edu/trds/grid/phoenix/phoenixm00/phoenixm00_5500.fits": "386ae15e6c1e1fe22389d4fc612c0718853f4cb0265def4e42f6015f047d4866"
+    }
+  },
+  "intervals_um": {
+    "H2O1.4": [
+      1.2,
+      1.34,
+      1.34,
+      1.48,
+      1.48,
+      1.62
+    ],
+    "CH4_1.66": [
+      1.48,
+      1.6,
+      1.6,
+      1.72,
+      1.72,
+      1.84
+    ],
+    "CH4_2.3": [
+      2.0,
+      2.2,
+      2.2,
+      2.4,
+      2.4,
+      2.6
+    ]
+  },
+  "source_sha256": {
+    "results/bio_v3_jwst_deep/soss_contrasts.csv": "94efe947188ad38c2f89157a0c0f56cc55c79dbaca5ea68a952b0a8c6d4d76be",
+    "results/bio_v3_jwst_deep/soss_projectors.csv": "d974b5c1ac1f1916dd3279bda0ade58f061eede250523299dea08c23c44fb946",
+    "results/bio_v3_jwst_deep/joint_models.json": "dfd10693895c132829810a2af9cbf75f456a8d809d1095d812de99e0b5ac012f",
+    "results/bio_v3_jwst_deep/joint_spectrum.csv": "a0d97916328bec1189e86daef989d1adc9a38ad0811eb9c6e86c6a712986177f",
+    "results/bio_v3_jwst_deep/soss/geometry.json": "8c1b8ef2c2475f6e878cde624e8357e712538f2995c3408ef091a602fca71681",
+    "results/bio_v3_jwst_deep/soss/trace_motion.csv": "dc8d9460205694f1e259a5c88f1b8a993f4e66d9f7c79e056a8ea456ead54acd",
+    "results/bio_v3_jwst_deep/soss/trace_motion.json": "7fba8b375f7fe7059452df1b67bfa52f7a207546eacb754fd9584247bb66aeb5",
+    "results/bio_v3_jwst_deep/soss/time_diagnostics.json": "b3b4606baf2c629e53d66c7af25eb7f1e1a1eaa7e46ab7dbdc6bf33b31a35e1f",
+    "results/bio_v3_jwst_deep/soss/spatial.npz": "67c250a8f33e758d013c0fc08a568fc661c0f45f0c4f33296043a8ba1a0edb4b",
+    "results/bio_v3_jwst_deep/figures/toi4336_trazas.png": "14bb4b7551ef2e95aab24c6e4f96af50a3a834bd8db344759bf484c8f9fdc4f4",
+    "results/bio_v3_jwst_deep/figures/toi4336_trazas.pdf": "d4fdd5143b26fa07476a045c7f85cb1b93d3fbd7a16c0f6501862945f6bcdb37",
+    "results/bio_v3_jwst_deep/figures/toi4336_espectro.png": "815f3ecda1d4f5ca20dc8969296a540370bc9abcc0e3d1cdd5cbf54d6f9e4e77",
+    "results/bio_v3_jwst_deep/figures/toi4336_espectro.pdf": "81ae587a1e1261d0448bf80f76b600852f191794b459e70892f9d42f68c607f5",
+    "results/bio_v3_jwst_deep/PREREGISTRATION.md": "157d88762d65a8c5d703a158a19ff61a846e62fe18d162ee4dbae67318ef1ff9",
+    "results/bio_v3_jwst_deep/references/toi4336_release/transmission_spectra.csv": "1c0c1999a6e5b6085dbf4e21b29714120418751ae83434856d0d0873bc7ba10f",
+    "results/bio_v3_jwst_deep/references/toi4336_release/toi4336ab_summary.json": "1eb8e3fe2b99d98beebcd1bc94c8d0633bc068a8a9c41c2f47050f05830daf11",
+    "results/bio_v3_jwst_deep/references/toi4336_release/control_inputs.json": "3b99e10557085880c925236c2b29785500be9c9021092760eda7af4d9dc5d5a5",
+    "results/bio_v3_jwst_deep/references/toi4336_release/spectral_covariance.csv.gz": "e6144c4d825ad2d3251c6af64abcb11dd49ac739c7817ad64206d98398f9b558",
+    "results/bio_v3_jwst_deep/soss/extracted.npz": "1084315e43b704b5b1e15e448fea7ef8aa9bdd22bf9f8107d9c50173206273c7",
+    "results/bio_v3_jwst_deep/soss/joint_covariance.npy": "e90444520cefcdb3499078082ecb2d82dd28931c542c50ae37d2ee5d81dc17b5",
+    "results/bio_v3_jwst_deep/references/calibration.npz": "211fdbd930c0e3b67da0de72461dbc1891ae4f268e1a6f5df8a9da4d116fc4b6",
+    "results/bio_v3_jwst_deep/references/reference_grid.npz": "5968a5cee59244493b1b57c0d211327acadc9b0ec0c95e6969e6d78f26a8ad0f",
+    "results/bio_v3_jwst_deep/references/trace_grid.npz": "cf60164a4c70c2f597668f847c887af2bf4dd9f4c7a6b2daca1875456dd5c1c0",
+    "results/bio_v3_jwst_deep/soss/seg001.json": "27615da10c291ecbd280569f43446cfe2d68a66138999d2653ce23abbe343323",
+    "results/bio_v3_jwst_deep/soss/seg002.json": "b90761243d87e69623471adac029bdaaf629a483caaa528bc707413dacc52115",
+    "results/bio_v3_jwst_deep/soss/seg003.json": "48879c82b0fbc6c0f2a1ffa15b8ae97555e418c6e0c7afbc8fe8b7090a76107a",
+    "results/bio_v3_jwst_deep/references/reference_sources.json": "b6200fe0acbb30e7621835aef16ab614d88f32802e6e020fc16f4cb96a8ddc1f",
+    "results/bio_v3_jwst_deep/references/trace_sources.json": "3ced12f7701fbda88c372437302b41acb85bb17320c4d80302a191d2b3236e07",
+    "results/bio_v3_jwst_deep/references/calibration_sources.json": "f721eeb8c7a0c43cf00b4c97ea20b87c8ba8b2140f2163ae2c8c8bd8d4c718b1",
+    "results/bio_v3_jwst_deep/soss/wavelength_source.json": "148da8d006fa56bf3c373ae83d76c703bd145897fd62295050876477e07a1233",
+    "results/bio_v3_jwst_deep/soss/order_reference.json": "734749b7f2189a01eb26e5105252eebdd331113316768d114f94dbc347413449",
+    "results/bio_v3_jwst_deep/soss/detector_receipt.json": "640b486d11e0b16c1529695ed6605e6f66455c515a09a06835c3231848a6fb72"
+  }
+}

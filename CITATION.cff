@@ -1,17 +1,17 @@
 cff-version: 1.2.0
 type: dataset
-title: "A single-visit 3.3 µm transmission feature in TOI-4336 A b"
+title: "TOI-4336 A b: Resolving a neighboring stellar trace in JWST transmission spectroscopy"
 message: "Please cite this version when using the measurements, control trials or verification code."
 authors:
   - family-names: "Jimenez Alba"
     given-names: "David"
     affiliation: "Independent Researcher, Spain"
-version: "1.0.0"
-doi: "10.5281/zenodo.25066284"
-date-released: "2026-12-10"
+version: "2.0.0"
+url: "https://github.com/Belzedar94/toi-4336-a-b-jwst/tree/v2.0.0"
+date-released: "2026-12-11"
 license: MIT
 repository-code: "https://github.com/Belzedar94/toi-4336-a-b-jwst"
-abstract: "A same-detector contrast and tests of competing absorbers in a temperate sub-Neptune, using JWST GO 4711."
+abstract: "A resolved spectral overlap in JWST NIRISS/SOSS, reduced transit light curves, injection tests and a covariance-aware joint SOSS and G395H analysis of TOI-4336 A b."
 keywords:
   - JWST
   - transmission spectroscopy

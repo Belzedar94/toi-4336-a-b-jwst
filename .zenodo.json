@@ -1,8 +1,8 @@
 {
-  "title": "A single-visit 3.3 µm transmission feature in TOI-4336 A b",
+  "title": "TOI-4336 A b: Resolving a neighboring stellar trace in JWST transmission spectroscopy",
   "upload_type": "dataset",
-  "publication_date": "2026-12-10",
-  "version": "1.0.0",
+  "publication_date": "2026-12-11",
+  "version": "2.0.0",
   "license": "MIT",
   "access_right": "open",
   "creators": [
@@ -11,7 +11,7 @@
       "affiliation": "Independent Researcher, Spain"
     }
   ],
-  "description": "<p>A same-detector contrast and tests of competing absorbers in a temperate sub-Neptune, using JWST GO 4711.</p><p>Includes compact derived measurements, offline verification code, a manuscript and referee diagnostics.</p>",
+  "description": "<p>Public GO 4711 detector data resolve an overlapping stellar spectrum in the NIRISS/SOSS transit of TOI-4336 A b. This release adds the detector stack, registered band measurements, injection controls and covariance-aware model comparisons with one G395H transit. The original measurements and offline code are included.</p>",
   "keywords": [
     "TOI-4336 A b",
     "JWST",
@@ -20,9 +20,14 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/Belzedar94/toi-4336-a-b-jwst/tree/v1.0.0",
+      "identifier": "https://github.com/Belzedar94/toi-4336-a-b-jwst/tree/v2.0.0",
       "relation": "isSupplementTo",
       "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25066284",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
     }
   ]
 }
